@@ -38,7 +38,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/你的用户名/yiju.git
+git clone https://github.com/cft0808/yiju.git
 cd yiju
 ```
 
