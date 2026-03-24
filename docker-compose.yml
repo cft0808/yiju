@@ -1,0 +1,11 @@
+services:
+  sandbox:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./saves:/app/saves
+      - ./.cache:/app/.cache
+    restart: unless-stopped
