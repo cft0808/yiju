@@ -1,4 +1,4 @@
-# 🎮 A股博弈沙盒
+# 🎮 弈局 — A股AI博弈沙盒
 
 > **⚠️ 声明：这是一个实验性的学习项目，不是投资工具。模拟结果不构成任何投资建议。**
 
@@ -38,8 +38,8 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/你的用户名/lianghua.git
-cd lianghua
+git clone https://github.com/你的用户名/yiju.git
+cd yiju
 ```
 
 ### 2. 后端
@@ -135,13 +135,23 @@ lianghua/
 
 这个项目的开发过程和 A 股量化分析的更多内容，欢迎关注我的公众号：
 
-> **公众号：量化看盘**
+<img src="docs/wechat_qr.JPG" width="200" alt="公众号：cft0808" />
 
-分享 AI + 量化 + A 股的实战探索，不定期更新项目进展。
+> **微信扫码关注公众号：cft0808**
+
+分享一些有趣的东西。
 
 ## 📄 License
 
 MIT License — 随便用，记得 Star ⭐
+
+## 📚 参考文献
+
+本项目的行为金融模型参考了以下经典理论：
+
+- Kahneman, D. & Tversky, A. (1979). *Prospect Theory: An Analysis of Decision under Risk*
+- Shefrin, H. & Statman, M. (1985). *The Disposition to Sell Winners Too Early and Ride Losers Too Long*
+- Hurst, H.E. (1951). *Long-term Storage Capacity of Reservoirs* (R/S 分析)
 
 ---
 

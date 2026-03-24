@@ -19,3 +19,4 @@ article_images/
 .claude/
 *.bak
 frontend/
+doc/
